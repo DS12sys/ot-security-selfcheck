@@ -1,0 +1,18 @@
+node_modules/
+dist/
+dist-pages/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+test-results/
+playwright-report/
+.vite/
+
+# local QA artifacts
+qa-artifacts/
+.playwright-mcp/
+test-results/
+playwright-report/

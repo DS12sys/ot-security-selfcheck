@@ -1,0 +1,25 @@
+{
+  "name": "ot-security-selfcheck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A private, browser-only self-check for a starter set of NIST SP 800-82 Rev. 3 OT controls.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test",
+    "test:e2e:pages": "playwright test --config playwright.pages.config.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "jsdom": "31.0.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  }
+}

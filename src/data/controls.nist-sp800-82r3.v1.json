@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "controlSetId": "nist-sp800-82r3-starter",
+  "controlSetVersion": "1.0.0",
+  "source": {
+    "title": "NIST SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security",
+    "revision": "Rev. 3",
+    "published": "2023-09",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf",
+    "baseCatalog": "SP 800-53 Rev. 5",
+    "note": "Control identifiers and titles: NIST SP 800-53 Rev. 5 / SP 800-82 Rev. 3, U.S. Government works not subject to U.S. copyright. Summaries and OT notes: original paraphrases, licensed under MIT with the code. Titles verified against the NIST OSCAL SP 800-53 Rev. 5 catalog (catalog version 5.2.0, last modified 2026-10-22) on 5 December 2026. The starter set is selected from SP 800-53 Rev. 5 for OT use by this project. It is not NIST's official OT overlay."
+  },
+  "families": [
+    {
+      "id": "AC",
+      "name": "Access Control"
+    },
+    {
+      "id": "AU",
+      "name": "Audit and Accountability"
+    },
+    {
+      "id": "CM",
+      "name": "Configuration Management"
+    },
+    {
+      "id": "CP",
+      "name": "Contingency Planning"
+    },
+    {
+      "id": "IA",
+      "name": "Identification and Authentication"
+    },
+    {
+      "id": "IR",
+      "name": "Incident Response"
+    },
+    {
+      "id": "PE",
+      "name": "Physical and Environmental Protection"
+    },
+    {
+      "id": "RA",
+      "name": "Risk Assessment"
+    },
+    {
+      "id": "SC",
+      "name": "System and Communications Protection"
+    },
+    {
+      "id": "SI",
+      "name": "System and Information Integrity"
+    }
+  ],
+  "controls": [
+    {
+      "id": "AC-2",
+      "family": "AC",
+      "title": "Account Management",
+      "summary": "Decide which accounts may exist, who approves them, and what each can do. Create, change, disable and remove accounts on purpose, and review them on a set schedule.",
+      "otConsideration": "Include shared operator, vendor and service accounts on HMIs, engineering workstations and controllers.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "AC-3",
+      "family": "AC",
+      "title": "Access Enforcement",
+      "summary": "Make systems check every request against approved permissions before granting access to data, functions or settings.",
+      "otConsideration": "Where a controller cannot enforce access itself, apply it on the network or at the engineering workstation instead.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "AC-17",
+      "family": "AC",
+      "title": "Remote Access",
+      "summary": "Allow remote connections only through approved methods, with documented rules and authorization before any use. Monitor and control each session.",
+      "otConsideration": "Vendor and support connections into the plant should be time-limited, logged and switched off when not in use.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "AU-2",
+      "family": "AU",
+      "title": "Event Logging",
+      "summary": "Choose which events your systems must record, such as logins, changes and failures, and confirm the systems can actually log them.",
+      "otConsideration": "Some field devices log little or nothing. Capture events at gateways, historians or network monitors where possible.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "AU-6",
+      "family": "AU",
+      "title": "Audit Record Review, Analysis, and Reporting",
+      "summary": "Look over logs on a regular schedule for signs of unusual or unauthorized activity, and report findings to the people who need to act.",
+      "otConsideration": "Compare what the logs show with expected process behavior, such as setpoint or logic changes outside maintenance windows.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "CM-2",
+      "family": "CM",
+      "title": "Baseline Configuration",
+      "summary": "Keep a current, approved record of how each system is set up, and update it whenever systems change.",
+      "otConsideration": "Store known-good copies of controller logic, firmware versions and device settings so you can compare and restore them.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "CM-7",
+      "family": "CM",
+      "title": "Least Functionality",
+      "summary": "Set up systems to provide only what the mission needs. Turn off or remove unneeded ports, protocols, services and software.",
+      "otConsideration": "Test changes before applying them, since disabling a service can affect the process. Document why any extra service stays on.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "CM-8",
+      "family": "CM",
+      "title": "System Component Inventory",
+      "summary": "Maintain an accurate list of the hardware and software that make up your systems, detailed enough to track and manage each item.",
+      "otConsideration": "Record controllers, I/O modules, network gear and firmware versions. Passive discovery is safer than active scans on live OT networks.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "CP-9",
+      "family": "CP",
+      "title": "System Backup",
+      "summary": "Make regular backups of system data, software and settings, and protect those copies from loss, change or unauthorized access.",
+      "otConsideration": "Back up controller programs, HMI projects and configurations, keep copies offline, and test that they restore.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "CP-10",
+      "family": "CP",
+      "title": "System Recovery and Reconstitution",
+      "summary": "Be able to bring systems back to a known, trusted state after a disruption, compromise or failure.",
+      "otConsideration": "Plan for safe manual operation during recovery, and keep spare parts and installation media ready.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "IA-2",
+      "family": "IA",
+      "title": "Identification and Authentication (Organizational Users)",
+      "summary": "Give each user a unique identity and confirm it before granting access. Use stronger methods, such as multi-factor, where risk is higher.",
+      "otConsideration": "Where devices only support shared logins, add compensating controls such as physical security, jump hosts and logging.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "IA-5",
+      "family": "IA",
+      "title": "Authenticator Management",
+      "summary": "Manage passwords, keys, tokens and certificates through their whole life: issue them securely, change defaults, protect them and replace them when needed.",
+      "otConsideration": "Change vendor default passwords on devices, and track credentials that are embedded in scripts or configurations.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "IR-4",
+      "family": "IR",
+      "title": "Incident Handling",
+      "summary": "Have a working process to prepare for, detect, analyze, contain, remove and recover from security incidents, and learn from each one.",
+      "otConsideration": "Include operations and safety staff, and weigh the impact on the physical process before isolating systems.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "IR-8",
+      "family": "IR",
+      "title": "Incident Response Plan",
+      "summary": "Write, approve and share a plan that sets out roles, steps and contacts for handling incidents. Review and update it on a schedule.",
+      "otConsideration": "Cover OT-specific scenarios and outside contacts such as vendors, integrators and the relevant authorities.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "PE-3",
+      "family": "PE",
+      "title": "Physical Access Control",
+      "summary": "Control who can physically enter areas holding systems. Check authorization at entry points and keep records of access.",
+      "otConsideration": "Secure control rooms, cabinets, remote sites and network closets, since physical access often bypasses network protections.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "RA-5",
+      "family": "RA",
+      "title": "Vulnerability Monitoring and Scanning",
+      "summary": "Look for weaknesses in systems on a regular basis and when new issues are announced. Analyze the results and fix what matters.",
+      "otConsideration": "Active scans can disrupt fragile devices. Prefer passive methods, vendor advisories and test systems for live OT.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "SC-7",
+      "family": "SC",
+      "title": "Boundary Protection",
+      "summary": "Watch and control traffic at external and key internal boundaries. Connect to outside networks only through managed interfaces.",
+      "otConsideration": "Separate OT from business networks with zones, firewalls and a buffer zone (DMZ), and deny traffic by default.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "SC-8",
+      "family": "SC",
+      "title": "Transmission Confidentiality and Integrity",
+      "summary": "Protect data as it moves between systems so it cannot be read or altered without detection.",
+      "otConsideration": "Many industrial protocols lack built-in protection. Consider encrypted tunnels or physical protection of cabling.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "SI-2",
+      "family": "SI",
+      "title": "Flaw Remediation",
+      "summary": "Find, report and fix software and firmware flaws. Test fixes first, then install them within set timeframes.",
+      "otConsideration": "Coordinate patches with the vendor and plan outages. Use compensating controls where patching must wait.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "SI-3",
+      "family": "SI",
+      "title": "Malicious Code Protection",
+      "summary": "Use tools and practices to detect and block malicious code at entry and exit points, and keep them updated.",
+      "otConsideration": "Check vendor compatibility before adding anti-malware. Application allowlisting and scanning removable media can help.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "SI-4",
+      "family": "SI",
+      "title": "System Monitoring",
+      "summary": "Watch systems for attacks, signs of attack and unauthorized connections or use, and act on what you find.",
+      "otConsideration": "Passive network monitoring that understands industrial protocols can spot unusual commands without affecting the process.",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    }
+  ]
+}
