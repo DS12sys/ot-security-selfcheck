@@ -1,6 +1,6 @@
-import type { AppState, ControlSet, Status } from './types';
-import { STATUS_LABELS } from './types';
-import { orphanIds } from './state';
+import type { AppState, ControlSet, Status } from '../types';
+import { STATUS_LABELS } from '../types';
+import { orphanIds } from '../state';
 
 const FORMULA_START = /^[\s]*[=+\-@\t\r]/;
 

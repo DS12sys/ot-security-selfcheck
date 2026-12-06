@@ -1,0 +1,19 @@
+/* Wider screens: side-by-side summary and a four-column status row. */
+@media (min-width: 48rem) {
+  #app {
+    padding: var(--space-4);
+  }
+  .summary {
+    flex-direction: row;
+    align-items: center;
+  }
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  fieldset.status {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+

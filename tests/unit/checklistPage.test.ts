@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { describe, it, expect, beforeEach } from 'vitest';
-import { mountApp } from '../../src/ui';
-import { STORAGE_KEY, UNREADABLE_KEY } from '../../src/storage';
+import { mountApp } from '../../src/pages/ChecklistPage';
+import { STORAGE_KEY, UNREADABLE_KEY } from '../../src/data/storage';
 import { BANNER_TEXT, PRIVACY_TEXT, FOOTER_TEXT, COPY } from '../../src/copy';
 import { controlSet, makeState, MemoryStorage, NOW } from './helpers';
 

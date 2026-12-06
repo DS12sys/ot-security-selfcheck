@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { escapeCsvField, toCsv } from '../../src/csv';
+import { escapeCsvField, toCsv } from '../../src/data/csv';
 import { controlSet, makeState, NOW } from './helpers';
 
 describe('escapeCsvField', () => {

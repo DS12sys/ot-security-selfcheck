@@ -1,5 +1,5 @@
-import type { Control, ControlSet, Family } from './types';
-import { isSafeId } from './types';
+import type { Control, ControlSet, Family } from '../types';
+import { isSafeId } from '../types';
 
 const isObj = (v: unknown): v is Record<string, unknown> =>
   typeof v === 'object' && v !== null && !Array.isArray(v);

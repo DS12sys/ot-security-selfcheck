@@ -1,5 +1,5 @@
-import type { AppState, ControlSet } from './types';
-import { createEmptyState } from './state';
+import type { AppState, ControlSet } from '../types';
+import { createEmptyState } from '../state';
 import { validateSavedState } from './validate';
 
 export const STORAGE_KEY = 'otcheck:v1';

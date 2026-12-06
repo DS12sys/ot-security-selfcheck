@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { STORAGE_KEY, UNREADABLE_KEY, loadState, saveState, clearStoredData } from '../../src/storage';
+import { STORAGE_KEY, UNREADABLE_KEY, loadState, saveState, clearStoredData } from '../../src/data/storage';
 import { controlSet, makeState, MemoryStorage, NOW } from './helpers';
 
 describe('storage round-trip', () => {

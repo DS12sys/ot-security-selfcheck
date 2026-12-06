@@ -1,4 +1,4 @@
-import type { AppState } from './types';
+import type { AppState } from '../types';
 import { validateSavedState } from './validate';
 
 export const MAX_IMPORT_BYTES = 1024 * 1024;

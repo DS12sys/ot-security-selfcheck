@@ -1,6 +1,6 @@
-import type { AppState, Entry } from './types';
-import { FORBIDDEN_KEYS, MAX_NOTE_LENGTH, STATUSES, isSafeId } from './types';
-import { emptyEntries } from './state';
+import type { AppState, Entry } from '../types';
+import { FORBIDDEN_KEYS, MAX_NOTE_LENGTH, STATUSES, isSafeId } from '../types';
+import { emptyEntries } from '../state';
 
 const MAX_ENTRIES = 2000;
 const TOP_KEYS = new Set(['schemaVersion', 'controlSetId', 'controlSetVersion', 'updatedAt', 'entries']);

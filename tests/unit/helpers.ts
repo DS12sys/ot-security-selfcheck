@@ -1,5 +1,5 @@
 import raw from '../../src/data/controls.nist-sp800-82r3.v1.json';
-import { validateControlSet } from '../../src/controlSet';
+import { validateControlSet } from '../../src/data/controlSet';
 import type { AppState, ControlSet } from '../../src/types';
 
 export const controlSet: ControlSet = validateControlSet(raw);

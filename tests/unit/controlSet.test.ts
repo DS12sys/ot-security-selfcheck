@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import raw from '../../src/data/controls.nist-sp800-82r3.v1.json';
-import { validateControlSet } from '../../src/controlSet';
+import { validateControlSet } from '../../src/data/controlSet';
 
 const clone = () => JSON.parse(JSON.stringify(raw));
 

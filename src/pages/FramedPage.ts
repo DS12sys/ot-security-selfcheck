@@ -1,4 +1,4 @@
-import { COPY } from './copy';
+import { COPY } from '../copy';
 
 // Clickjacking defence. A meta CSP can't set frame-ancestors and GitHub Pages
 // can't send headers, so the app checks for itself and refuses to render in a

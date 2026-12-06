@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { describe, it, expect } from 'vitest';
-import { isFramed, renderFramedNotice } from '../../src/frame';
+import { isFramed, renderFramedNotice } from '../../src/pages/FramedPage';
 import { COPY } from '../../src/copy';
 
 describe('frame-buster', () => {

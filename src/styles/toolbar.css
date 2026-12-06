@@ -1,0 +1,59 @@
+/* Progress bar, save status and the export / import / clear buttons. */
+/* Progress + toolbar */
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.progress-block {
+  flex: 1 1 auto;
+}
+progress {
+  width: 100%;
+  height: 12px;
+  accent-color: var(--done);
+}
+.progress-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  align-items: baseline;
+}
+.save-status {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+button {
+  font: inherit;
+  min-height: 44px;
+  min-width: 44px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: 4px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+  cursor: pointer;
+}
+button.secondary {
+  background: transparent;
+  color: var(--accent);
+}
+button.danger-outline {
+  background: transparent;
+  color: var(--danger);
+  border-color: var(--danger);
+}
+button.danger {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: var(--on-danger);
+}
+

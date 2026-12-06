@@ -1,0 +1,55 @@
+/* Top of the page: skip link, header, banner, privacy note, alerts and messages. */
+/* Skip link */
+.skip {
+  position: absolute;
+  left: var(--space-2);
+  top: -100px;
+  padding: var(--space-2) var(--space-3);
+  background: var(--accent);
+  color: var(--on-accent);
+  z-index: 10;
+}
+.skip:focus {
+  top: var(--space-2);
+}
+
+header {
+  margin-bottom: var(--space-3);
+}
+.subtitle {
+  color: var(--muted);
+}
+
+.banner {
+  background: var(--banner-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: var(--space-2) var(--space-3);
+  font-weight: 600;
+  margin-bottom: var(--space-2);
+}
+
+.privacy {
+  color: var(--muted);
+  margin-bottom: var(--space-3);
+}
+
+.alert:empty,
+.message:empty {
+  display: none;
+}
+.alert {
+  border: 2px solid var(--danger);
+  color: var(--text);
+  border-radius: 4px;
+  padding: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.message {
+  border-left: 4px solid var(--done);
+  padding: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-3);
+  background: var(--surface);
+}
+

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { parseImport, toJsonExport, MAX_IMPORT_BYTES, exceedsDepth } from '../../src/importExport';
+import { parseImport, toJsonExport, MAX_IMPORT_BYTES, exceedsDepth } from '../../src/data/importExport';
 import { makeState, NOW } from './helpers';
 
 const valid = () => makeState({ 'AC-2': { status: 'done', note: 'ok', updatedAt: NOW } });
@@ -104,7 +104,7 @@ describe('exceedsDepth', () => {
 
 describe('exportFilename', () => {
   it("uses the user's local date", async () => {
-    const { exportFilename } = await import('../../src/importExport');
+    const { exportFilename } = await import('../../src/data/importExport');
     const d = new Date(2026, 11, 31, 23, 30); // local time, late evening
     expect(exportFilename('csv', d)).toBe('ot-selfcheck-2026-12-31.csv');
   });
